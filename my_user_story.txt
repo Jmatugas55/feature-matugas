@@ -1,0 +1,9 @@
+Selected App: Google Messages (Messages App developed by Google)
+
+I selected the Google Messages app because it is one of the primary tools I use daily for personal communication, academic coordination, and receiving important notifications(eg. Load). While the app is reliable, I often encounter difficulty identifying urgent or important messages when they are mixed with spam, promotional texts, and less time-sensitive conversations.
+
+User Story:
+
+As a mobile user, I want AI to intelligently prioritize and categorize my messages based on urgency and content, so that I can quickly identify important conversations and respond to them in a timely manner.
+
+By integrating this AI-powered feature, Google Messages would become more efficient and user-centered. It would help reduce message overload, improve productivity, and ensure that critical information is never overlooked.
